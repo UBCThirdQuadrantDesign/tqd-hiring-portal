@@ -47,7 +47,7 @@ export function OverviewPanel({ onApply }: { onApply: () => void }) {
               {(section.groups as readonly RoleGroup[]).map((group) => (
                 <div key={group.title}>
                   {group.subheading && (
-                    <div className="text-[16px] font-extrabold tracking-[0.18em] uppercase text-ink mt-2 mb-3">
+                    <div className="text-[16px] font-extrabold tracking-[0.06em] uppercase text-olive mt-2 mb-3">
                       {group.subheading}
                     </div>
                   )}

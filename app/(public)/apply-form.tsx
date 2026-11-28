@@ -9,7 +9,7 @@ import { FileDropField } from "@/components/file-drop-field";
 
 // Suffix bumps per intake: the cycle label is reused for the winter round, and
 // a September draft left in localStorage shouldn't prefill the new form.
-const DRAFT_KEY = `tqd-application-draft-${application.cycle}-r2`;
+const DRAFT_KEY = `tqd-application-draft-${application.cycle}-r3`;
 const initialState: SubmitState = { ok: false };
 
 type DraftFields = {

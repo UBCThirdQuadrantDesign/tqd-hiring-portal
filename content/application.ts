@@ -84,24 +84,14 @@ export const application = {
       // Each group renders as a role name with its responsibilities beneath it.
       groups: [
         {
-          subheading: "Marketing",
-          title: "Journalism",
+          subheading: "",
+          title: "Marketing",
           bullets: [
-            "Write articles, blog posts, newsletters and project updates for our website and channels",
-            "Advocate for TQD!!",
-          ],
-        },
-        {
-          title: "Outreach",
-          bullets: [
-            "Find and contact architecture, engineering and construction firms, professionals, government bodies and UBC faculty",
-          ],
-        },
-        {
-          title: "Social Media",
-          bullets: [
-            "Plan, create and post content for Instagram, LinkedIn and other platforms, including Reels and short-form video",
+            "Journalism: Write articles, blog posts, newsletters and project updates for our website and channels",
+            "Outreach: Find and contact architecture, engineering and construction firms, professionals, government bodies and UBC faculty",
+            "Social Media: Plan, create and post content for Instagram, LinkedIn and other platforms, including Reels and short-form video",
             "If applicable, submit some of your previous work with your application (very casual)",
+            "Advocate for TQD!!",
           ],
         },
       ],

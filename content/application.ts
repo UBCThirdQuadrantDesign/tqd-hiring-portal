@@ -13,11 +13,7 @@
  * of `answers` because the review board filters/sorts on them.
  */
 
-export const SUBTEAMS = [
-  "Journalism",
-  "Outreach",
-  "Social Media",
-] as const;
+export const SUBTEAMS = ["Marketing"] as const;
 
 export const YEARS = [
   "1st year",
@@ -88,6 +84,7 @@ export const application = {
       // Each group renders as a role name with its responsibilities beneath it.
       groups: [
         {
+          subheading: "Marketing",
           title: "Journalism",
           bullets: [
             "Write articles, blog posts, newsletters and project updates for our website and channels",
@@ -104,7 +101,7 @@ export const application = {
           title: "Social Media",
           bullets: [
             "Plan, create and post content for Instagram, LinkedIn and other platforms, including Reels and short-form video",
-            "Submit some of your previous work with your application (very casual)",
+            "If applicable, submit some of your previous work with your application (very casual)",
           ],
         },
       ],
@@ -114,10 +111,10 @@ export const application = {
       paragraphs: [],
       groups: [],
       bullets: [
-        "Anybody! Regardless of what you're studying or what year you're in, if you think you're a good fit, we encourage you to apply.",
-        "Interested in storytelling through journalism and marketing.",
-        "Passionate about heat-resilient, sustainable housing, uplifting our local community, and reimagining what the future of Vancouver could look like.",
-        "Eager to advocate for change and make an impact.",
+        "Anybody! Regardless of what you're studying or what year you're in, if you think you're a good fit, we encourage you to apply",
+        "Interested in storytelling through journalism and marketing",
+        "Passionate about heat-resilient, sustainable housing, uplifting our local community, and reimagining what the future of Vancouver could look like",
+        "Eager to advocate for change and make an impact",
         "Ready to have fun. We are a STUDENT design team. If you're not having fun, you're not doing it right!",
       ],
     },

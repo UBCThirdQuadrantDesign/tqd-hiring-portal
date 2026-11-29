@@ -78,7 +78,7 @@ export const application = {
  
   overview: [
     {
-      heading: "Open Roles",
+      heading: "Open roles",
       paragraphs: [],
       bullets: [],
       // Each group renders as a role name with its responsibilities beneath it.

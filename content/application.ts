@@ -13,7 +13,7 @@
  * of `answers` because the review board filters/sorts on them.
  */
 
-export const SUBTEAMS = ["Marketing"] as const;
+export const SUBTEAMS = ["Marketing", "Engineering", "Architecture"] as const;
 
 export const YEARS = [
   "1st year",
@@ -94,6 +94,23 @@ export const application = {
             "Advocate for TQD!!",
           ],
         },
+        {
+          subheading: "",
+          title: "Engineering",
+          bullets: [
+            "We are looking for engineers interested in sustainable building design",
+            "Knowledge of energy modelling, LCAs, or cost analysis preferred",
+            "Co-op experience preferred",
+          ],
+        },
+        {
+          subheading: "",
+          title: "Architecture",
+          bullets: [
+            "Translate concepts into drawings, models and spatial plans",
+            "Technical experience with Revit, Rhino, Illustrator, and Photoshop strongly preferred",
+          ],
+        },
       ],
     },
     {
@@ -102,7 +119,6 @@ export const application = {
       groups: [],
       bullets: [
         "Anybody! Regardless of what you're studying or what year you're in, if you think you're a good fit, we encourage you to apply",
-        "Interested in storytelling through journalism and marketing",
         "Passionate about heat-resilient, sustainable housing, uplifting our local community, and reimagining what the future of Vancouver could look like",
         "Eager to advocate for change and make an impact",
         "Ready to have fun. We are a STUDENT design team. If you're not having fun, you're not doing it right!",

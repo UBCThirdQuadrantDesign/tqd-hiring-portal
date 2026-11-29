@@ -87,10 +87,10 @@ export const application = {
           subheading: "",
           title: "Marketing",
           bullets: [
-            "Journalism: Write articles, blog posts, newsletters and project updates for our website and channels",
-            "Outreach: Find and contact architecture, engineering and construction firms, professionals, government bodies and UBC faculty",
-            "Social Media: Plan, create and post content for Instagram, LinkedIn and other platforms, including Reels and short-form video",
-            "If applicable, submit some of your previous work with your application (very casual)",
+            "Journalism: Write articles, blog posts, newsletters, and project updates for our website and channels",
+            "Outreach: Find and contact architecture, engineering, and construction firms, professionals, government bodies, and UBC faculty",
+            "Social Media: Plan, create, and post content for Instagram, LinkedIn, and other platforms, including Reels and short-form video",
+            "If applicable, submit samples of previous work with your application (very casual!)",
             "Advocate for TQD!!",
           ],
         },
@@ -98,16 +98,15 @@ export const application = {
           subheading: "",
           title: "Engineering",
           bullets: [
-            "We are looking for engineers interested in sustainable building design",
+            "Interested in sustainable building design",
             "Knowledge of energy modelling, LCAs, or cost analysis preferred",
-            "Co-op experience preferred",
           ],
         },
         {
           subheading: "",
           title: "Architecture",
           bullets: [
-            "Translate concepts into drawings, models and spatial plans",
+            "Translate concepts into drawings, models, and spatial plans",
             "Technical experience with Revit, Rhino, Illustrator, and Photoshop strongly preferred",
           ],
         },

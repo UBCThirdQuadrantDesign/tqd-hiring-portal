@@ -72,7 +72,7 @@ export const application = {
   title: "Application",
   meta: [
     /*{label: "Commitment", value: "6–10 hrs / week"},*/
-    { label: "Deadline", value: "Open until roles are filled" },
+    { label: "Deadline", value: "Sunday, January 10 at 11:59 PM" },
   ],
   subteams: SUBTEAMS,
  
@@ -99,7 +99,7 @@ export const application = {
           title: "Engineering",
           bullets: [
             "Interested in sustainable building design",
-            "Knowledge of energy modelling, LCAs, or cost analysis preferred",
+            "Energy: Knowledge of energy modelling, LCAs, or cost analysis preferred",
           ],
         },
         {

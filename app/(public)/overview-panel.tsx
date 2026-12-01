@@ -118,6 +118,6 @@ const faqItems = [
   {
     value: "item-2",
     trigger: "When do applications close?",
-    content: "Applications stay open until all roles are filled, so we encourage you to apply early! Email ubcthirdquadrantdesign@gmail.com with any questions.",
+    content: "Applications close Sunday, January 10 at 11:59 PM, and we encourage you to apply early! Email ubcthirdquadrantdesign@gmail.com with any questions.",
   },
 ];
